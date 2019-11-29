@@ -38,7 +38,7 @@ In the two examples above, the speed was not rounded so the actual tempo matches
 The speed refers to how many frames each row gets. Fixed-point representation (Q format) is used for the speed. 5 bits are used for the integral and 3 bits are used for the fraction (Q53). All possible values for speed exist in the range 0.0-31.875. Valid speed values are in the range 1.0-31.0. The fractional part of the speed accumulates until a whole frame is made.
 
 If a speed has no fractional part, then EVERY row will take the same amount of frames to run.  
-If a speed has a fractional part, then SOME rows will take more an extra frame than others.
+If a speed has a fractional part, then SOME rows will take an extra frame than others.
 
 ## Example timings
 
