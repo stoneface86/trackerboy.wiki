@@ -68,14 +68,14 @@ An effect can take 1 or 2 bytes, depends on the number of parameter the effect r
 
 ## Example
 
-The following is a pattern of size 3. The resulting pattern stream is shown below.
+The following is a pattern of size 3. The resulting pattern stream is shown below. Note: only 1 effect per track is shown in the example to save space. The column in this example are: note, instrument, volume, effect.
 
 ```
-| CH1                  | CH2                  | CH3                  | CH4                  |
-|======================|======================|======================|======================|
-| C-4 01 D ... ... ... | A-3 05 . A12 ... ... | ... .. . 000 ... ... | C-4 0F . ... ... ... |
-| F-4 01 . ... ... ... | ... .. . ... ... ... | ... .. . ... ... ... | C-4 10 . ... ... ... |
-| ... .. . ... ... ... | ... .. . ... ... ... | ... .. . ... ... ... | ... .. . ... ... ... |
+| CH1          | CH2          | CH3          | CH4          |
+|==============|==============|==============|==============|
+| C-4 01 D ... | A-3 05 . A12 | ... .. . 000 | C-4 0F . ... |
+| F-4 01 . ... | ... .. . ... | ... .. . ... | C-4 10 . ... |
+| ... .. . ... | ... .. . ... | ... .. . ... | ... .. . ... |
 ```
 Row 0: `0x6B 0x9B 0x01 0x95 0x05 0x01 0xA1 0x02 0x01 0x00 0x9B 0x0F`  
 Row 1: `0x09 0x1D 0x9B 0x10`  
@@ -85,6 +85,6 @@ Row 2: `0x00`
 
 Rows are variable sized in the pattern stream, thus random access is not possible without searching from the start.
 
-The above example would require 17 bytes in the ROM. A row in the stream can vary in size from 1-69 bytes. The 69 bytes is only possible if every column was set and used 2 parameter effects for all effects. So in general, the size of the row depends on how many columns are set.
+The above example would require 17 bytes in the ROM. A row in the stream can vary in size from 1-69 bytes. The 69 bytes is only possible if every column was set and used 2 parameter effects for all effects (can be done, but unlikely). So in general, the size of the row depends on how many columns are set.
 
 In a stream, if an instrument is set, then a note MUST be set. However, the opposite is not true. When an instrument is not set (instrument byte omitted and bit 7 of note byte is cleared), the previously set instrument is used. By default, the previous instrument id is 0. In the example, the second row doesn't specify an instrument id in track 1 since it is the same as the last one that was set.
