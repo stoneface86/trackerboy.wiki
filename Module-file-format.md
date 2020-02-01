@@ -1,3 +1,5 @@
+DEPRECATED. This new [format](https://github.com/stoneface86/trackerboy/wiki/File-format) is used instead.
+
 A trackerboy module file (\*.tbm), contains songs, instruments, waveforms and information about the artist. This file is composed of a header and table data. For details on the format of tables, see [Table file format](https://github.com/stoneface86/trackerboy/wiki/Table-file-format). All multi-byte fields are stored in little-endian. All offset fields are absolute.
 
 # Header
