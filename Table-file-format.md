@@ -1,3 +1,5 @@
+DEPRECATED. This new [format](https://github.com/stoneface86/trackerboy/wiki/File-format) is used instead.
+
 # Overview
 
 Instruments, Songs and Waveforms are stored in tables and are addressable by a 1 byte identifier. These tables are saved to a file inside a module (\*.tbm) or individually (*.tbi, *.tbs, *.tbw). All multi-byte quantities are stored little-endian. The offset fields are used for integrity checking and are absolute offsets in the file.
