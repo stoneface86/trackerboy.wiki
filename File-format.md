@@ -102,7 +102,7 @@ The payload is located right after the header (offset 160). Its layout depends o
 
 ## Table payload
 
-The format of the table payload starts with the size of the table (1 byte). The actual size of the table is size+1 It is then followed by item data.
+The format of the table payload starts with the size of the table (2 bytes). It is then followed by an array of item data.
 
 ### Item data format
 
