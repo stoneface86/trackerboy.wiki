@@ -11,7 +11,7 @@ Tempo, RPB and Speed determine the timing of a trackerboy song.
 `speed = (60 fps * 60 sec/min) / (tempo * RPB)`  
 `speed = 3600 f/min / (tempo * RPB)`
 
-The speed is in Q53 format so the result should be rounded to the nearest eighth.
+The speed is in Q5.3 format so the result should be rounded to the nearest eighth.
 
 The actual tempo can then be calculated by using the rounded speed
 
