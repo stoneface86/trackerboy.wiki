@@ -54,7 +54,8 @@ Effects to be (possibly) implemented in the future
 ### Notes
 
 Volume effects are not implemented at this time since changing the volume on the gameboy requires
-a channel retrigger, which resets the phase. Software volume control (without retrigger) is doable but tricky. 
+a channel retrigger, which resets the phase. Software volume control (without retrigger) is doable but tricky.
+Hardware envelope will be used in the mean time as it is easier to implement and has little overhead.
 This may change in the future.
 
 The effects chosen are a reduced set from famitracker's, with the same syntax for convenience.
