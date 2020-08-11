@@ -1,11 +1,7 @@
 # Effect list
 
 Here is a table of all available effects. Please note that this table is not final and may change during
-development. There are two kinds of effects, track effects and pattern effects. A track effect is set in
-a track's effect column and the effect will apply to that track only. If the track does not support the
-effect it is ignored by the tracker. Pattern effects are set in the pattern effect column and can only
-be used in that column. Attempting to use a pattern effect in a track effect column and vice versa will
-be ignored by the tracker.
+development. There are two kinds of effects, track effects and pattern effects.
 
 ## Track Effects
 
