@@ -20,17 +20,16 @@ priority when in conflict, for example setting pitch slide when arpeggio is enab
 | 2xx  | 1          | Yes         | Pitch slide down                |  ✓  |  ✓ |  ✓  |     |
 | 3xx  | 1          | Yes         | Automatic portamento            |  ✓  |  ✓ |  ✓  |     |
 | 4xy  | 2          | Yes         | Vibrato                         |  ✓  |  ✓ |  ✓  |     |
-| Exx  | 1          | No          | Set persistent volume setting   |  ✓  |  ✓ |  ✓  |  ✓  |
+| Exx  | 1          | No          | Set channel envelope            |  ✓  |  ✓ |  ✓  |  ✓  |
 | Gxx  | 1          | No          | Note delay                      |  ✓  |  ✓ |  ✓  |  ✓  |
 | Hxx  | 1          | No          | Set hardware sweep register     |  ✓  |     |     |     |
 | Jxy  | 2          | No          | Set persistent panning setting  |  ✓  |  ✓ |  ✓  |  ✓  |
-| Mxx  | 1          | Yes         | Run the given macro             |  ✓  |  ✓ |  ✓  |  ✓  |
-| N00  | 0          | No          | Stop running the macro          |  ✓  |  ✓ |  ✓  |  ✓  |
+| L00  | 0          | No          | Lock channel (music priority)   |  ✓  |  ✓ |  ✓  |  ✓  |
 | Pxx  | 1          | No          | Fine tuning                     |  ✓  |  ✓ |  ✓  |     |
 | Qxy  | 2          | Yes         | Note slide up                   |  ✓  |  ✓ |  ✓  |     |
 | Rxy  | 2          | Yes         | Note slide down                 |  ✓  |  ✓ |  ✓  |     |
 | Sxx  | 1          | No          | Delayed note cut                |  ✓  |  ✓ |  ✓  |  ✓  |
-| Vxx  | 1          | No          | Set persistent timbre setting   |  ✓  |  ✓ |  ✓  |  ✓  |
+| Vxx  | 1          | No          | Set channel timbre setting      |  ✓  |  ✓ |  ✓  |  ✓  |
 
 ## Pattern effects
 
@@ -42,8 +41,7 @@ These effects apply to the pattern
 | C00  | 0          | Pattern halt                            |
 | Dxx  | 1          | Goto next pattern and start at row xx   |
 | Fxx  | 1          | speed/tempo change (xx is Q5.3 format)  |
-| Sxx  | 1          | Play sound effect xx                    |
-| T0x  | 1          | Stop playing sound effect on x channels |
+| Txx  | 1          | Play sound effect xx                    |
 
 Effects to be (possibly) implemented in the future
 | Code | Parameters | Continuous? | Applies to | Description                     | CH1 | CH2 | CH3 | CH4 |
