@@ -8,7 +8,7 @@ The figure below defines the Header structure used in all file types. All multi-
      +0     +1     +2     +3
  0   +---------------------------+
      |                           |
-     | signature (~TRACKERBOY~)  |
+     | signature ( TRACKERBOY )  |
      |                           |
  12  +---------------------------+
      | version major             |
@@ -60,7 +60,7 @@ The figure below defines the Header structure used in all file types. All multi-
 
 ## Signature
 
-Every trackerboy file begins with this signature `~TRACKERBOY~` in order to identify the file as a trackerboy file.
+Every trackerboy file begins with this signature `\0TRACKERBOY\0` in order to identify the file as a trackerboy file.
 
 ## Version
 
@@ -85,7 +85,7 @@ This byte defines the type of file that follows the header.
 |-------|-----------|--------------------------------------------------------------------|
 | 0x0   | .tbm      | Module file, payload contains instrument, waveform and song tables |
 | 0x1   | .tbi      | Instrument file, payload contains instrument table                 |
-| 0x2   | .tbs      | Song file, payload contains song table                             |
+| 0x2   | .tbs      | Song file, payload contains song list                              |
 | 0x3   | .tbw      | Wave file, payload contains wave table                             |
 
 A file with a type not listed in the above table will not be read.
