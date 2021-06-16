@@ -1,3 +1,5 @@
+NOTE: This format is not used in the driver or anywhere in the trackerboy source code. It is kept for archival purposes.
+
 # Overview
 
 Pattern streams are pattern data that is understood by the gameboy player. It differs than the format used in libtrackerboy as the gameboy has limited memory. Rows in a stream can vary in size, with the minimum being 1 byte.
