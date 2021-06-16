@@ -11,7 +11,7 @@ Tempo, RPB and Speed determine the timing of a trackerboy song.
 `speed = (60 fps * 60 sec/min) / (tempo * RPB)`  
 `speed = 3600 f/min / (tempo * RPB)`
 
-The speed is in Q5.3 format so the result should be rounded to the nearest eighth.
+The speed is in Q4.4 format so the result should be rounded to the nearest sixteenth.
 
 The actual tempo can then be calculated by using the rounded speed
 
@@ -35,7 +35,7 @@ In the two examples above, the speed was not rounded so the actual tempo matches
 
 # Speed format
 
-The speed refers to how many frames each row gets. Fixed-point representation (Q format) is used for the speed. 5 bits are used for the integral and 3 bits are used for the fraction (Q53). All possible values for speed exist in the range 0.0-31.875. Valid speed values are in the range 1.0-31.0. The fractional part of the speed accumulates until a whole frame is made.
+The speed refers to how many frames each row gets. Fixed-point representation (Q format) is used for the speed. 4 bits are used for the integral and 4 bits are used for the fraction (Q4.4). All possible values for speed exist in the range 0.0-15.9375 Valid speed values are in the range 1.0-15.0. The fractional part of the speed accumulates until a whole frame is made.
 
 If a speed has no fractional part, then EVERY row will take the same amount of frames to run.  
 If a speed has a fractional part, then SOME rows will take an extra frame than others.
