@@ -16,6 +16,7 @@ priority when in conflict, for example setting pitch slide when arpeggio is enab
 | 2xx  | 1          | Yes         | Pitch slide down                |
 | 3xx  | 1          | Yes         | Automatic portamento            |
 | 4xy  | 2          | Yes         | Square vibrato                  |
+| 5xx  | 1          | No          | Set vibrato delay               |
 | Exx  | 1          | No          | Set channel envelope            |
 | Gxx  | 1          | No          | Note delay                      |
 | Hxx  | 1          | No          | Set hardware sweep register     |
