@@ -96,9 +96,17 @@ The strings at the end of the header contain information about the author of the
 
 Note that the size and naming of these strings are identical to the ones in *.gbs file format. This is intentional, as exporting to gbs is a planned feature.
 
-# Payload formats
+# Payload
 
-The payload is located right after the header (offset 160). Its layout depends on the type field in the header. There are two kinds of payloads, table and module. A table payload is the serialized form of a table. A module payload is just a container for a table of each possible type.
+The payload is located right after the header (offset 160). It is a fixed number of "blocks" or tagged data with a size.
+
+## Block format
+A block contains a id, which determines the type of data contained in the block, and a length for the contained data.
+| Offset | Size   | Description |
+|--------|--------|-------------|
+| 0      | 4      | Id          |
+| 4      | 4      | Length      |
+| 8      | varies | data        |
 
 ## Table payload
 
