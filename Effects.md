@@ -69,7 +69,7 @@ This may change in the future.
 The effects chosen are a reduced set from famitracker's, with the same syntax for convenience.
 
 Sound effects are prioritized over music. When a sound effect is triggered, all tracks it uses will be
-locked. This means that any notes on those track(s) will be ignored while the sound effect plays. The track
-is unlocked when the sound effect finishes playing or by using the T0x effect.
+unlocked. This means that any notes on those track(s) will be ignored while the sound effect plays. The track
+is locked when the sound effect finishes playing or by using the L00 effect.
 
 Continuous effects can be turned off by setting the same effect with one parameter set to 0.
