@@ -107,6 +107,24 @@ Note that the revision will not change until trackerboy is released (major
 version 1), therefore, the file format is subject to changes **at any moment**
 during the development phase.
 
+## System
+
+The system field determines which gameboy model this module is for. Since the driver
+is updated every vblank, the system field determines the framerate, tick rate or
+vblank interval for the driver. The available choices are listed in the table:
+
+| Value | System name | Tick rate |
+|-------|-------------|-----------|
+| 0x0   | DMG         | 59.7 Hz   |
+| 0x1   | SGB         | 61.1 Hz   |
+| 0x2   | Custom      | varies    |
+
+If the system is custom, then a custom tick rate is used instead of the system's
+vblank. The custom tick rate is stored in the `customFramerate` field of the
+header.
+
+For new modules the DMG system is selected.
+
 ## Author information
 
 The strings at the end of the header contain information about the author of
