@@ -9,7 +9,7 @@ These effects are applied to a single track/channel. A continuous effect will ru
 Some effects cannot be applied simultaneously (ie, arpeggio and pitch slide). The last set effect takes
 priority when in conflict, for example setting pitch slide when arpeggio is enabled will turn off arpeggio.
 
-| Code | Parameters | Continuous? | Description                     
+| Code | Parameters | Continuous? | Description                     |
 |:----:|:----------:|:-----------:|:-------------------------------:|
 | 0xy  | 2          | Yes         | Arpeggio with halftones x and y |
 | 1xx  | 1          | Yes         | Pitch slide up                  |
@@ -20,13 +20,13 @@ priority when in conflict, for example setting pitch slide when arpeggio is enab
 | Exx  | 1          | No          | Set channel envelope            |
 | Gxx  | 1          | No          | Note delay                      |
 | Hxx  | 1          | No          | Set hardware sweep register     |
-| Ixy  | 2          | No          | Set persistent panning setting  |
+| I0x  | 2          | No          | Set persistent panning setting  |
 | L00  | 0          | No          | Lock channel (music priority)   |
 | Pxx  | 1          | No          | Fine tuning                     |
 | Qxy  | 2          | Yes         | Note slide up                   |
 | Rxy  | 2          | Yes         | Note slide down                 |
 | Sxx  | 1          | No          | Delayed note cut                |
-| Vxx  | 1          | No          | Set channel timbre setting      |
+| V0x  | 1          | No          | Set channel timbre setting      |
 
 ## Pattern effects
 
@@ -50,6 +50,10 @@ the volume (0 = mute, 1 = 25%, 2 = 50%, 3 = 100%). For the noise channel, it set
 LFSR (0 = 15-bit, 1 2 or 3 = 7-bit). The default timbre settings for the pulse, wave and noise channels
 are 75% duty, 100% wave volume, and 15-bit width, respectively. 
 
+I0x changes the channel's panning, where x is a value from 0 to 3 (0 = mute, 1 = left, 2 = right, 3 = middle).
+
+Hxx only effects CH1 (Only CH1 has a frequency sweep). Using Hxx on any channel will modify CH1's sweep register.
+
 Frequency effects on CH4 modulate note values for all effects. For example, pitch slides transpose the
 current note by the parameter given. A note slide up with parameter 1 will cause the current noise note
 to increment by 1 each frame.
@@ -66,7 +70,7 @@ a channel retrigger, which resets frequency counter. Software volume control (wi
 Hardware envelope will be used in the mean time as it is easier to implement and has little overhead.
 This may change in the future.
 
-The effects chosen are a reduced set from famitracker's, with the same syntax for convenience.
+The effects chosen are a reduced set from FamiTracker's, with the same syntax for convenience.
 
 Sound effects are prioritized over music. When a sound effect is triggered, all tracks it uses will be
 unlocked. This means that any notes on those track(s) will be ignored while the sound effect plays. The track
