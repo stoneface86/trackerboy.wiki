@@ -20,7 +20,7 @@ priority when in conflict, for example setting pitch slide when arpeggio is enab
 | Exx  | 1          | No          | Set channel envelope            |
 | Gxx  | 1          | No          | Note delay                      |
 | Hxx  | 1          | No          | Set hardware sweep register     |
-| I0x  | 2          | No          | Set persistent panning setting  |
+| I0x  | 1          | No          | Set persistent panning setting  |
 | L00  | 0          | No          | Lock channel (music priority)   |
 | Pxx  | 1          | No          | Fine tuning                     |
 | Qxy  | 2          | Yes         | Note slide up                   |
