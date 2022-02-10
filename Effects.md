@@ -38,6 +38,7 @@ These effects apply to the pattern
 | C00  | 0          | Pattern halt                            |
 | Dxx  | 1          | Goto next pattern and start at row xx   |
 | Fxx  | 1          | speed/tempo change (xx is Q4.4 format)  |
+| Jxy  | 2          | Set global volume scale                 |
 | Txx  | 1          | Play sound effect xx                    |
 
 ### Notes
@@ -52,7 +53,7 @@ are 75% duty, 100% wave volume, and 15-bit width, respectively.
 
 I0x changes the channel's panning, where x is a value from 0 to 3 (0 = mute, 1 = left, 2 = right, 3 = middle).
 
-Hxx only effects CH1 (Only CH1 has a frequency sweep). Using Hxx on any channel will modify CH1's sweep register.
+Hxx can only be used on CH1 (Only CH1 has a frequency sweep).
 
 Frequency effects on CH4 modulate note values for all effects. For example, pitch slides transpose the
 current note by the parameter given. A note slide up with parameter 1 will cause the current noise note
@@ -77,3 +78,5 @@ unlocked. This means that any notes on those track(s) will be ignored while the 
 is locked when the sound effect finishes playing or by using the L00 effect.
 
 Continuous effects can be turned off by setting the same effect with one parameter set to 0.
+
+The Jxy effect (global volume) effects both music and SFX.
