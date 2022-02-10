@@ -349,6 +349,10 @@ will be ignored.
 
 Changes to the file format are listed here, ordered from new to last.
 
+## Revision C (1.1)
+Introduced in v0.6.0
+ - adds a new effect, Jxy, for setting the global volume
+
 ## Revision B (1.0)
 Introduced in v0.5.0, adds multiple song support.
  - file revision is now a major/minor set of numbers
