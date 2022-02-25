@@ -1,3 +1,5 @@
+**NOTE: This page is no longer being updated, see the [manual page](https://www.trackerboy.org/manual/tracker/speed/) instead.**
+
 Tempo, RPB and Speed determine the timing of a trackerboy song.
 
 # Definitions
