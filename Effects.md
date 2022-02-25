@@ -1,5 +1,7 @@
 # Effect list
 
+**NOTE: This page is no longer being updated, see the [manual page](https://www.trackerboy.org/manual/tracker/effect-list/) instead.**
+
 Here is a table of all available effects. Please note that this table is not final and may change during
 development. There are two kinds of effects, track effects and pattern effects.
 
