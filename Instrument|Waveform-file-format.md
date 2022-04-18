@@ -34,3 +34,4 @@ are exactly the same as the module format, see that specification for more info.
 
 # Payload
 The payload is single INST block for .tbi files, and a single WAVE block for .tbw files. See the module file format for the format of these blocks.
+The format of these blocks are the same as the module ones except for one key detail: the id at the start is omitted.
